@@ -1,0 +1,17 @@
+Banked Cloze
+
+In this section, there is a passage with several blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. You may not use any of the words in the bank more than once.
+
+A) activeB) collectiveC) combatingD) emergenceE) essentialF) exceedingG) expertiseH) factorsI) flexibleJ) independenceK) predictL) proceedM) significanceN) stridesO) wearable
+        By 2060, the number of adults aged 65 and older in the USA is expected to reach 94.7 million, making up almost a quarter of the population. Many older adults live with conditions that affect their physical health, mental well-being, and (1)------
+ . This creates complex medical and social needs that require a broad approach. To manage these needs, it is (2)------
+ to address not only medical issues but also the social and community (3)-------
+ that impact overall health. Unfortunately, many healthcare settings lack the specialized training, tools, and (4)-------
+ required to provide this kind of comprehensive care.
+        Artificial intelligence (AI) could offer a solution to these challenges. AI refers to technologies that allow machines to learn, reason, and make decisions, sometimes (5)-------
+ human abilities. Recently, AI and digital technologies have made significant (6)-------
+ in transforming healthcare. For instance, machine learning can analyze data from (7)-------
+ devices like smartwatches and smartphones to track patients’ health and (8)------
+ the outcomes of specific treatments. Voice assistants can support patients in following treatment plans, improving prescribed therapies, and (9)-------
+ loneliness. Computer vision can analyze diagnostic (诊断性的) images (such as CT scans and MRIs) to identify health conditions in older adults. These technologies allow patients to take a more (10)-------
+ role in managing their health, improving engagement, and ultimately enhancing their well-being and health outcomes.

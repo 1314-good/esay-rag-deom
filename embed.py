@@ -1,7 +1,7 @@
 import os 
 from openai import OpenAI
 import chromadb
-from langchain.text_splitter import MarkdownHeaderTextSplitter, RecursiveCharacterTextSplitter
+from langchain_text_splitters import MarkdownHeaderTextSplitter, RecursiveCharacterTextSplitter
 from langchain_core.documents import Document
 
 
@@ -18,24 +18,29 @@ class text_embedding():
         self.chromadb_client = chromadb.PersistentClient("./chroma.db")
         self.chromadb_collection = self.chromadb_client.get_or_create_collection("Newton")
 
-
     def read_file(self) -> str:
         with open(self.file, 'r', encoding='utf-8') as f:
             return f.read()
 
     def get_chunks(self) -> list[str]:
-        text = self.read_file()
-        text_split = text.split("\n\n")
-        
-        chunks = []
-        header = ''
-        for c in text_split:
-            if c.startswith("#"):
-                header += f"{c}\n"
-            else:
-                chunks.append(f"{header}{c}")
-                header = ''
-        return chunks 
+        from langchain_text_splitters import RecursiveCharacterTextSplitter
+
+        text = self.read_file()  # 现在它能找到 read_file 了
+
+        text_splitter = RecursiveCharacterTextSplitter(
+            chunk_size=200,
+            chunk_overlap=20,
+            separators=["\n\n", "\n", "。", "！", "？", " ", ""]
+        )
+
+        chunks = text_splitter.split_text(text)
+
+        print(f"====== 成功将文档切分为 {len(chunks)} 块 ======")
+        for i, c in enumerate(chunks[:2]):
+            print(f"--- 预览第{i + 1}块 ---")
+            print(c)
+
+        return chunks
 
     
     def embed(self, text: str) -> list[float]:

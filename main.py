@@ -4,24 +4,22 @@ from pathlib import Path
 from openai import OpenAI
 
 
-embed_model_config = {
-    'api_key': os.getenv('ALI_API_KEY'),
-    'base_url': os.getenv('ALI_BASE_URL'),
-    'model': 'text-embedding-v4',
-}
+api_key = os.getenv("OPENAI_API_KEY")
+base_url = os.getenv("OPENAI_API_KEY")
+
 
 query_client = OpenAI(
-            api_key = os.getenv('ALI_API_KEY'),
-            base_url = os.getenv('ALI_BASE_URL'),
-                )
+            api_key ="sk-ws-H.XDEYYXD.65x5.MEQCIC45kUwvcXnbcCJ1BONbFDj2_9o55nnbReQMucnWPFSrAiBJPuui95EfiU9ZP4H9LObMlVE8_O4aCpA5NvoVV6i43w" ,
+            base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+)
 chat_model = 'qwen-plus-2025-04-28'
 
 
-
-file = './test_novel.md'
+file = './测试题.txt'
 
 INSTRUCTION = 'Given a web search query, retrieve relevant passages that answer the query.'
-QUERY = '牛顿刚刚穿越的时候，面对侍卫的包围，拿出了什么受到天子召见？'
+QUERY = '将合适的词填入横线上'
+
 # QUERY = '牛顿做了什么之后受到天子赏识，从而掌管钦天监？'
 # QUERY = None
 if not QUERY:
@@ -29,12 +27,14 @@ if not QUERY:
 
 query_prompt = f"{INSTRUCTION}\n{QUERY}"
 embed = text_embedding(file=file, model_config=embed_model_config)
-if not Path("./chroma.db").exists():
-    embed.create_db()
+print("======开始重新读取文档并建库=======")
+embed.create_db()
 
 search_results = embed.search_db(query_prompt)
+print("======检测到相关内容=======")
+print(search_results)
 
-system_prompt = '''你是个专业的文档检索助手，擅长从检索出来的文档中，找到对应的内容来回答用户的提问。
+system_prompt = '''如果检索到文档中有相关内容，请尽量根据这些内容进行推理与回答，不要直接说没有相关信息。
     检索文档将在<documents><\documents>中，用户的提问在<query><\query>中。
 '''
 prompt_template = '''
