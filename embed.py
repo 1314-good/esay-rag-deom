@@ -25,12 +25,12 @@ class text_embedding():
     def get_chunks(self) -> list[str]:
         from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-        text = self.read_file()  # 现在它能找到 read_file 了
+        text = self.read_file()
 
         text_splitter = RecursiveCharacterTextSplitter(
-            chunk_size=200,
-            chunk_overlap=20,
-            separators=["\n\n", "\n", "。", "！", "？", " ", ""]
+            chunk_size=300,
+            chunk_overlap=50,
+            separators=["\n\n", "\n", "。", "！", "？", ".", "!", "?", " ", ""]
         )
 
         chunks = text_splitter.split_text(text)
@@ -41,7 +41,6 @@ class text_embedding():
             print(c)
 
         return chunks
-
     
     def embed(self, text: str) -> list[float]:
         # embedding.data: list[Embedding]

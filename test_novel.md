@@ -1,53 +1,61 @@
- 万有引力乱朝纲
+Matching Paragraphs with Information
 
-牛顿意外坠落紫禁城御花园。他随手用三棱镜分解阳光，被惊为天人，钦点入朝。钦天监预报日食失败，牛顿用万有引力定律推演，精确到秒。满朝哗然，老监正撞柱自尽。他改革税制，用微积分计算田亩赋税，世家大族恨之入骨。宰相派刺客夜袭，牛顿用棱镜聚焦月光点燃刺客衣袍。边关告急，他造望远镜窥敌营，制抛物线投石机大破敌军。庆功宴上，皇帝赐下蟒袍玉带，牛顿却在官袍下藏着未完成的《自然哲学的数学原理》。
+In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter.
 
- 第一回 异客惊坠帝王苑 虹霓乍现紫宸前
+The Unknown Giants of the Deep Oceans
 
-是日，天启七年，仲夏。紫禁城御苑内，万寿山石畔，忽闻一声裂帛也似的巨响，烟尘陡起，惊散锦鳞仙鹤。待尘埃稍定，但见奇装异服一男子，深目高鼻，袍染异色，委顿于名花异草之间，怀中紧抱一乌沉沉铁匣。此人，泰西英伦奇士牛顿也，为究心引力之秘，误触玄机，竟堕此间。
+(A)Journeys to the deepest parts of the ocean have revealed dark, cold, and mysterious worlds filled with strange life forms. Many of these creatures are completely new to science. Marine scientist and deep-sea explorer Edith Widder uses a powerful comparison to explain how little we know about the ocean. She says that if all the world’s oceans were the size of Manhattan, we would have explored only the first floor of the buildings on one city block. This simple image helps us understand the scale of the unknown.
+(B)The oceans cover more than 70% of Earth’s surface and make up about 99.5% of the planet’s living space by volume. Most of this space lies deep underwater, far below sunlight.
+(C)The race to find these species is becoming urgent. Deep-sea mining companies are preparing to harvest valuable minerals from the ocean floor. Climate change is also warming the seas and making them more acidic. Rising temperatures and chemical changes can harm marine ecosystems(生态系统). Scientists worry that species may disappear before we even know they exist. This raises an important question: after so much exploration, how do we know there are still new large animals to discover?
+(D)Scientists use several methods to estimate how many species remain undiscovered. One method involves studying a small area of the ocean floor many times. For example, researchers might visit one section of the seabed, the bottom of the ocean or sea, and record all the species they observe. On their next visit, they note any species they did not see before. At first, they usually find many new species. If they continue repeating this process, the number of new species found each time begins to decrease. When scientists plot this information on a graph, the curve rises quickly at first and then gradually becomes flatter. When it nearly levels off, it suggests that most species in that area have been identified.
+(E)For larger animals such as sharks, fish, and marine mammals, researchers often reach this flat point. Bigger animals are easier to see and are usually discovered earlier. But when scientists study tiny organisms in the deep sea, the curve does not level off. It continues to rise. This means that many small species remain undiscovered, especially in deep and remote environments.
+(F)The deep sea is one of the most promising places to find new life. The main reason is simple: humans have not spent much time there. Deep-sea missions require special equipment, strong underwater vehicles, and large budgets. It is difficult and expensive to send robots or submarines(潜水艇) thousands of metres below the surface. Yet whenever scientists do explore these areas, they often discover extraordinary creatures.
+(G)Edith Widder believes that the way scientists have explored the ocean in the past may have limited discoveries. Traditional methods used bright lights and noisy submarines. Many deep-sea animals are sensitive to light and moving objects. They may swim away before researchers can observe them. Widder wondered how many animals escaped simply because they could see the lights coming.
+(H)To solve this problem, Widder looked for inspiration from nature and created a device that copied the light system of a deep-sea creature called the stoplight fish, a small fish known for its glowing spots, similar to traffic lights. Most deep-sea animals produce and see only blue light, because blue travels far in water. But the stoplight fish can produce and see red light. It has a special filter that allows it to create red light that other animals cannot easily detect.
+(I)Widder also added a special light display to her device based on a species of fish called Atolla. When attacked, this fish produces a bright circular pattern of blue light. Scientists believe this display may act like an alarm signal, attracting a larger enemy to scare away the attacker.
+(J)Widder placed her homemade device in the deep sea near a saltwater pool, an area where hungry creatures often hunt. At first, she used only red light. For the first time, animals did not swim away from the camera. Widder was very delighted because she knew she had her window into the deep sea. Later, she triggered the Atolla light pattern. Just 86 seconds after turning it on, a six-foot-long sea creature appeared. It was completely new to science and so unusual that scientists could not place it in any known scientific family. The team on the ship was shocked and extremely excited.
+(K)At the same time, deep-sea mining is becoming a serious possibility. Some countries have announced plans to mine the seabed for valuable minerals. These minerals are often found in manganese nodules, which are rock-like lumps on the ocean floor. They contain important metals that are useful to various industries. Mining them would require removing large areas of seabed.
+(L)Scientists are concerned because we know very little about life in these areas. In 2022, researchers explored the Clarion-Clipperton Zone in the Pacific Ocean, a region rich in manganese nodules. They found many strange creatures with backbones, arms, and see-through bodies. Of the 55 species recorded, at least 39 were believed to be new to science.
+(M)Experiments show that damage to deep-sea ecosystems can last for decades. In one study, scientists disturbed a section of seabed to create effects similar to mining. Even 26 years later, the ecosystem had not fully recovered. Some species were still reduced, and their diversity remained lower than before.
+(N)These findings suggest that deep-sea mining could cause long-term or even permanent harm. Edith Widder warns that humans are exploiting the oceans before fully understanding them. We have fished, dragged nets, and disturbed the seabed without knowing what we might lose.
+(O)The deep ocean remains one of the last great unknown places on Earth. It holds an incredible diversity of species and ecosystems, different from anything on land. New technology is helping scientists explore more carefully and effectively. But time is limited. If we destroy these habitats before studying them, we may lose species forever, without ever knowing they existed.
 
-值圣天子率群臣游幸苑中，陡见异状，龙目惊疑。侍卫如狼似虎，刀戟森然，直指牛顿。牛顿惶然四顾，日光正烈。忽瞥见匣中三棱玻璃晶柱，心念电转，急取之迎向骄阳。倏忽间，一道七彩长虹，玲珑剔透，竟自其掌中凭空生出，横跨琼林玉树，直映御前！天子愕然，群臣失色，以为神迹。天子指其虹，龙音清越：“真乃天降异人！速宣上殿！”
+11.--------
 
- 第二回 钦天谬算招天怒 西法精推震庙堂
+Valuable metals sit on the ocean floor in the form of rock-like objects that industries want to collect.
 
-未几，牛顿奉诏入朝，暂居馆驿。是日，钦天监正匍匐丹墀，面无人色，汗透重衣：“臣…臣万死！据古法推演，今日未时三刻当有日蚀之异，然…然赤日高悬，天象朗朗，毫厘未亏！” 龙颜倏沉，殿宇内寒气骤生，天子含怒之声如金玉交击：“食君之禄，竟误报天象？尔等头颅，尚欲安在颈上乎？”
+12.--------
 
-群臣股栗之际，忽闻班末一声拗口汉话：“慢！” 牛顿排众而出，昂首道：“陛下，容臣一试。” 不取罗盘浑仪，但索笔墨算筹。但见其指运如飞，笔下奇形符箓如群蚁排衙，口中念念有词：“引力常数…轨道偏心率…” 俄顷掷笔，声震殿陛：“依臣所算，日蚀当始于申时初刻七分，止于申时二刻三分，暗九分！” 语毕，殿外铜壶滴漏，恰指申初七分。骄阳果如被天狗所噬，金边渐蚀，殿内光影随之昏昧。满朝朱紫，相顾失色，如见鬼神。老监正面如死灰，忽发一声悲号：“天道崩矣！” 竟以头触蟠龙金柱，血溅五步！
+One method to determine the number of unknown species is to repeatedly examine the same small area of seabed.
 
- 第三回 算尽毫厘惊田赋 恨生膏肓动杀机
+13.--------
 
-老监正血溅金銮，余悸未消，牛顿已奉旨掌钦天监印信。然其心岂囿于观星测象？见赋税册籍混乱，田亩计量古拙不堪，豪强隐田逃税，黎庶赋役不均，遂慨然上疏，请厘清天下田亩，更定税制。疏中有言：“当以新法度田，依几何精算其积，据变化之率定其赋，毫厘不爽，轻重均平。”
+The deep sea remains largely unexplored, mainly due to the high costs and technical challenges of reaching it.
 
-天子深以为然，诏命试行于京畿。牛顿亲率算吏，持新制量器，纵横阡陌。其法迥异常规，不用步弓绳尺，但以三角测法，辅以纸上曲直之图，顷刻间将不规田亩析为三角、方矩之形，复以微积之术，穷究其毫末增减之数。算盘噼啪之声昼夜不绝，赋册所列，尺寸分明，积弊无所遁形。昔日膏腴之地匿报顷亩者，赋额骤增；瘠薄小田反得减负。百姓初疑，既而额手称庆。然世家豪右，视若眼中钉、肉中刺，切齿之声闻于深宅。华堂夜宴，金杯玉箸间，低语切切：“此獠不除，吾辈无噍类矣！”
+14.--------
 
- 第四回 月魄凝光焚刺客 棱晶借焰退豺狼
+Comparing the oceans to a city block helps people realize how little exploration has been done.
 
-更深漏断，万籁俱寂。钦天监值房内一灯如豆，牛顿犹伏案演算，鹅毛笔尖划过莎草纸，沙沙作响。窗外，数道鬼魅黑影悄无声息翻过高墙，落地如狸猫，利刃在月下泛着幽蓝寒芒，直扑透出微光的窗棂。
+15.--------
 
-破窗声骤起，劲风裹挟杀气卷入！牛顿惊觉抬头，三张蒙面狞脸已至眼前。千钧一发，他猛抓起案头棱镜，不退反进，直迎窗扉涌入的清冷月华。棱镜疾转，三道凝练如实质的炽白光柱倏然迸发，精准无比地投射在刺客胸前黑衣之上！那黑衣“嗤啦”一声，青烟腾起，焦臭弥漫。刺客惨嚎顿起，如被烙铁加身，剧痛钻心，手中钢刀“当啷”坠地，只顾扑打胸前跳跃的幽蓝火苗。一人衣袍尽燃，化作火球翻滚哀号。余者魂飞魄散，哪敢再进？拖着灼伤的同伴，惶惶然如丧家之犬，遁入浓稠夜色。牛顿立于狼藉之中，镜面月光流转，映亮他沉静如渊的眼眸。
+Researchers once witnessed a surprisingly large and unfamiliar creature just over a minute after using a special light pattern.
 
- 第五回 千里目穷窥虏帐 抛物线定破戎机
+16.--------
 
-北疆烽火，八百里加急飞报入京：瓦剌铁骑十万，陈兵雁门关外，连营数十里，旌旗蔽日。关城告急！庙堂之上，衮衮诸公或主和亲，或议坚壁，争论不休。牛顿排众奏曰：“陛下勿忧，臣有法退敌。请备水晶、锡铅、松脂、精铜，并巧匠十名，限期十日。”
+A deep-sea creature’s ability to produce red light inspired a scientist to develop a new observation tool.
 
-十日间，牛顿闭门工坊，叮当锤凿之声不绝。及期，献上两物：其一曰“千里镜”，长逾六尺，粗若碗口，铜管森然。天子登临德胜门敌楼，举镜北望，敌营刁斗、士卒须眉竟历历在目！其二为改良之配重投石机，形制古拙，然牛顿亲调其梢杆曲度与配重，复以墨线弹画，定其抛射轨迹，谓之“抛物线”。试射之日，斗大石弹呼啸离梢，划破长空，其势如流星经天，落点竟奇准无比，远超旧弩。瓦剌大营中，毡帐轰然坍塌，人马惊惶奔突如沸汤。未几，瓦剌遣使乞和，关城围解。捷报传回，举朝沸腾，牛顿之名，一时无两。
+17.--------
 
- 第六回 蟒袍玉带酬勋业 素纸鹅毛藏玄机
+Even after many years, environments on the ocean floor show little sign of full recovery from human disturbance, according to an experiment.
 
-凯歌高奏，銮驾还宫。麟德殿内，华灯耀彩，御香氤氲。珍馐罗列，仙乐悠扬，天子设宴以酬大功。酒过三巡，内侍总管高捧鎏金朱漆盘，上覆明黄锦缎，趋步至牛顿席前。锦缎掀开，赫然是簇新的绛紫蟒袍、嵌宝玉带、七梁进贤冠！珠光宝气，耀得满殿生辉。
+18.--------
 
-天子含笑举杯：“爱卿经纬天地，功在社稷，特赐冠服，入阁参赞机务！” 群臣山呼万岁，艳羡、妒忌、敬畏种种目光交织如网。牛顿依礼谢恩，恭敬接下这泼天富贵。然无人窥见，宽大庄重的蟒袍广袖之内，他手指悄然抚过内衬中一册硬物边缘。宴散人静，值房孤灯下，他褪去华服，珍重取出袖中物——竟是一叠写满蝇头洋文与奇异算符的莎草纸稿，首页赫然题着《Philosophiæ Naturalis Principia Mathematica》（自然哲学的数学原理）。鹅毛笔尖蘸饱浓墨，他在摇曳烛光下续写未竟的宇宙诗篇，窗外巍峨宫阙的阴影，沉沉压上纸角。
+Some countries are now moving forward with plans to extract minerals from the deep seabed.
 
- 第七回 银镜聚阳焚粮道 天火骤降丧敌胆
+19.--------
 
-瓦剌败盟，复引控弦之士二十万，汹汹再叩雄关。此番学得乖了，营盘扎得极散，粮秣深藏于百里外险峻山谷之中，自谓万无一失。前线告急文书雪片般飞入京师。
+Larger ocean animals tend to be discovered by scientists earlier than smaller ones.
 
-牛顿奉旨督军雁门。登关瞭望，见敌势浩大，粮道隐蔽，众将皆蹙眉。牛顿沉吟片刻，命军中巧匠星夜赶制巨物。不数日，数百面等人高的明晃晃巨镜造毕，其面平滑如银湖，框以坚实硬木。择一赤日炎炎、万里无云之日，牛顿亲率死士，偃旗息鼓，绕行险峻山径，将巨镜悄然运至俯瞰敌粮仓之山脊。
+20.--------
 
-“角度校准…对正焦点！” 牛顿低喝。令旗挥下，数百巨镜齐转，镜面微调，将毒辣的日光凶悍地聚焦于一点——谷底连绵的粮草垛！初时一缕青烟袅袅，俄顷，“轰”地一声，烈焰凭空腾起，如金蛇狂舞，贪婪地吞噬干燥的粮草。谷中登时大乱！瓦剌兵卒魂飞魄散，仰见山脊强光刺目如天神震怒，烈焰自晴空降下，皆以为天罚，抛戈弃甲，伏地捣蒜般叩拜哭嚎：“长生天降罪了！” 粮草尽焚，军心溃散，瓦剌不战自乱，仓皇北遁。
-
- 第八回 宦海浮沉窥天道 玉阶独步仰星河
-
-庆功盛典，更胜前番。牛顿运筹帷幄，谈笑间强虏灰飞烟灭，圣眷如日中天。然“天火焚粮”奇策，亦令朝野暗流汹涌。台谏奏章悄然递入大内，言其“操弄妖术，恐非社稷之福”。宰相府夜宴，世家显贵推杯换盏间，皆露忧惧之色。
-
-是夜，更深人静。牛顿屏退侍从，独步于空旷寂寥的汉白玉丹墀之上。头顶，紫微垣星辰历历，银河横亘天宇，亘古如斯。他仰首久久凝望，仿佛要穿透这深邃天幕。指尖无意识摩挲着袖中那枚随他穿越时空的三棱镜，冰冷的触感直透心底。宦海诡谲，荣辱翻覆，不过须臾泡影。唯有头顶这森严运转的星图，与怀中那未竟的煌煌巨著，蕴藏着永恒不灭的秩序与真理。他立于巍峨宫阙的阴影里，身影渺小如尘，目光却灼然如星，投向那超越王权兴衰的宇宙深处。群星无声，静默旋转，冷眼旁观着脚下玉阶上这孤独的异乡客，以及他袖中那本足以掀动另一个世界的书稿。
+A recent study identified dozens of creatures that had never been recorded before.

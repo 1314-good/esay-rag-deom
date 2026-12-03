@@ -1,5 +1,13 @@
-__pycache__
-.DS_Store
+.env
+
+__pycache__/
+*.py[cod]
+
 chroma.db/
+
 text_bk.md
 test.ipynb
+
+.DS_Store
+.idea/
+.vscode/
